@@ -117,7 +117,10 @@ class ResortAPITester:
         if self.failed_tests:
             print(f"\n❌ FAILED TESTS:")
             for fail in self.failed_tests:
-                print(f"  • {fail.get('test', 'Unknown')}: {fail.get('error', f\"Expected {fail.get('expected')}, got {fail.get('actual')}\"")}")
+                if 'error' in fail:
+                    print(f"  • {fail.get('test', 'Unknown')}: {fail['error']}")
+                else:
+                    print(f"  • {fail.get('test', 'Unknown')}: Expected {fail.get('expected')}, got {fail.get('actual')}")
         
         return self.tests_run == self.tests_passed
 
