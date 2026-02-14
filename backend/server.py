@@ -6,7 +6,7 @@ import os
 import logging
 from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict
-from typing import List
+from typing import List, Optional
 import uuid
 from datetime import datetime, timezone
 
@@ -33,6 +33,25 @@ class StatusCheck(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     client_name: str
     timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+
+class ContactForm(BaseModel):
+    name: str
+    email: str
+    phone: Optional[str] = None
+    message: str
+
+
+class ContactResponse(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    name: str
+    email: str
+    phone: Optional[str] = None
+    message: str
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    status: str = "pending"
 
 class StatusCheckCreate(BaseModel):
     client_name: str
@@ -65,6 +84,35 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+
+# Contact form endpoint
+@api_router.post("/contact", response_model=ContactResponse)
+async def submit_contact_form(form: ContactForm):
+    contact_obj = ContactResponse(
+        name=form.name,
+        email=form.email,
+        phone=form.phone,
+        message=form.message
+    )
+    
+    # Convert to dict and serialize datetime to ISO string for MongoDB
+    doc = contact_obj.model_dump()
+    doc['timestamp'] = doc['timestamp'].isoformat()
+    
+    _ = await db.contact_submissions.insert_one(doc)
+    return contact_obj
+
+
+@api_router.get("/contact", response_model=List[ContactResponse])
+async def get_contact_submissions():
+    submissions = await db.contact_submissions.find({}, {"_id": 0}).to_list(1000)
+    
+    for submission in submissions:
+        if isinstance(submission['timestamp'], str):
+            submission['timestamp'] = datetime.fromisoformat(submission['timestamp'])
+    
+    return submissions
 
 # Include the router in the main app
 app.include_router(api_router)
