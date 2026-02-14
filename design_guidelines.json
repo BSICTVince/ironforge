@@ -1,0 +1,126 @@
+{
+  "project_name": "Spiderman_Theme_Resort",
+  "design_philosophy": {
+    "theme": "Cinematic Luxury",
+    "core_concept": "The thrill of a blockbuster movie meets the elegance of a 5-star resort. A dark-mode, high-contrast experience inspired by Spiderman launch aesthetics.",
+    "emotional_tone": "Exclusive, Dynamic, Bold, Immersive",
+    "principles": [
+      "Fusion: Luxury Resort x Superhero Blockbuster",
+      "Motion: Everything must arrive with purpose (parallax, slide-ins)",
+      "Depth: Use Z-axis layering (webs, shadows, floating cards)",
+      "Contrast: Deep blacks vs Electric accents"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Unbounded, sans-serif",
+      "weights": ["700", "900"],
+      "usage": "Hero titles, Section headers",
+      "letter_spacing": "tracking-tighter",
+      "transform": "uppercase"
+    },
+    "body": {
+      "family": "Space Grotesk, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Paragraphs, UI labels",
+      "letter_spacing": "tracking-wide"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#050505",
+        "secondary": "#0F0F11",
+        "card": "#161618"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B"
+      },
+      "brand": {
+        "primary": "#E62429",
+        "secondary": "#2B56C7",
+        "accent": "#FFD700"
+      },
+      "status": {
+        "success": "#10B981",
+        "error": "#EF4444",
+        "warning": "#F59E0B"
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(180deg, rgba(5,5,5,0) 0%, rgba(5,5,5,0.8) 100%)",
+      "brand_glow": "radial-gradient(circle, rgba(230,36,41,0.3) 0%, rgba(5,5,5,0) 70%)"
+    }
+  },
+  "layout_system": {
+    "grid_strategy": "Bento Grid (Mode A: Tetris)",
+    "container_width": "max-w-7xl mx-auto px-6",
+    "spacing": {
+      "section_gap": "py-24 or py-32",
+      "element_gap": "gap-8"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#E62429] hover:bg-[#C41E23] text-white rounded-none skew-x-[-10deg] px-8 py-4 font-bold tracking-widest uppercase transition-all duration-300 hover:tracking-[0.2em] shadow-[0_0_20px_rgba(230,36,41,0.5)]",
+      "secondary": "bg-transparent border border-white/20 hover:border-white text-white rounded-none px-8 py-4 uppercase tracking-widest transition-all hover:bg-white/5"
+    },
+    "cards": {
+      "style": "bg-[#161618] border border-white/5 hover:border-[#E62429]/50 transition-colors duration-500 group overflow-hidden relative",
+      "hover_effect": "Scale up image 1.1x, dark overlay opacity increase"
+    },
+    "navigation": {
+      "style": "fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-xl border-b border-white/5 h-20 flex items-center justify-between px-6"
+    }
+  },
+  "motion": {
+    "transitions": "all 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "entrance": "fade-up (y: 20px, opacity: 0 to 1)",
+    "parallax": "Use 'react-scroll-parallax' or simple CSS transform translateZ for depth",
+    "hover": "Scale 1.05, Glow intensity increase"
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1762417422726-a71c033a8376?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBob3RlbCUyMG5pZ2h0JTIwZXh0ZXJpb3IlMjBtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzcxMDI5ODk5fDA&ixlib=rb-4.1.0&q=85",
+    "amenities": {
+      "pool": "https://images.unsplash.com/photo-1574728435494-4134e681f687?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjByZXNvcnQlMjBpbmZpbml0eSUyMHBvb2wlMjBuaWdodCUyMGRyYW1hdGljJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzcxMDI5OTAwfDA&ixlib=rb-4.1.0&q=85",
+      "dining": "https://images.unsplash.com/photo-1766832255363-c9f060ade8b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxmaW5lJTIwZGluaW5nJTIwbHV4dXJ5JTIwcmVzdGF1cmFudCUyMGRhcmslMjBtb29keSUyMGludGVyaW9yfGVufDB8fHx8MTc3MTAyOTkwMXww&ixlib=rb-4.1.0&q=85",
+      "room": "https://images.unsplash.com/photo-1675494051231-8b210c6069d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBsdXh1cnklMjBob3RlbCUyMHN1aXRlJTIwaW50ZXJpb3IlMjBuaWdodCUyMGNpdHklMjB2aWV3fGVufDB8fHx8MTc3MTAyOTkwMnww&ixlib=rb-4.1.0&q=85",
+      "spa": "https://images.unsplash.com/photo-1729623812749-f35a86808051?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZXNvcnQlMjBpbmZpbml0eSUyMHBvb2wlMjBuaWdodCUyMGRyYW1hdGljJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzcxMDI5OTAwfDA&ixlib=rb-4.1.0&q=85"
+    },
+    "activities": {
+      "zipline": "https://images.unsplash.com/photo-1768465105286-92a1d4d6d66b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHx6aXAlMjBsaW5pbmclMjBhZHZlbnR1cmUlMjBmb3Jlc3QlMjBleGNpdGluZ3xlbnwwfHx8fDE3NzEwMjk5MDJ8MA&ixlib=rb-4.1.0&q=85",
+      "climbing": "https://images.unsplash.com/photo-1696105539018-a73a53770934?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwzfHxyb2NrJTIwY2xpbWJpbmclMjBpbmRvb3IlMjBtb2Rlcm4lMjBneW0lMjB3YWxsfGVufDB8fHx8MTc3MTAyOTkwM3ww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle noise/grain overlay on the background to prevent digital banding and add 'film' quality.",
+    "effects": [
+      "Spotlight gradients on hover",
+      "Red/Blue chromatic aberration on heavy motion",
+      "Spider-web SVG overlays in parallax backgrounds (subtle opacity 0.05)"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Install 'framer-motion' for entrance animations.",
+    "Use standard <a> tags for navigation anchors since it's a single page (e.g., #amenities).",
+    "Create a 'Navbar' component that is sticky.",
+    "Create a 'Hero' component with the parallax background.",
+    "Create 'BentoGrid' for amenities.",
+    "Ensure 'data-testid' is on all buttons.",
+    "Use Tailwind's arbitrary values for specific brand colors if not in config.",
+    "The Amenities/Rooms and Things To Do cards must link to separate pages (React Router routes: /amenities, /things-to-do).",
+    "Main Home page is a One-Pager with previews."
+  ],
+  "UNIVERSAL_GUIDELINES": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "NEVER use AI assistant Emoji characters",
+    "Every interaction needs micro-animations",
+    "Use 2-3x more spacing than feels comfortable"
+  ]
+}
