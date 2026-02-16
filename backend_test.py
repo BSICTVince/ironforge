@@ -125,10 +125,10 @@ class GymAPITester:
         return self.tests_run == self.tests_passed
 
 def main():
-    print("🚀 Starting Resort Website Backend API Tests")
+    print("🚀 Starting IronForge Fitness Website Backend API Tests")
     print("=" * 60)
     
-    tester = ResortAPITester()
+    tester = GymAPITester()
     
     # Run all tests
     root_ok = tester.test_root_endpoint()
