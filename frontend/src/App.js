@@ -3,8 +3,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
-import Amenities from "./pages/Amenities";
-import ThingsToDo from "./pages/ThingsToDo";
+import Programs from "./pages/Programs";
+import Workouts from "./pages/Workouts";
 
 function App() {
   return (
@@ -14,8 +14,8 @@ function App() {
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/amenities" element={<Amenities />} />
-            <Route path="/things-to-do" element={<ThingsToDo />} />
+            <Route path="/programs" element={<Programs />} />
+            <Route path="/workouts" element={<Workouts />} />
           </Routes>
         </main>
         <Footer />
