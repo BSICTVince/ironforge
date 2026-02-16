@@ -19,10 +19,10 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', href: isHomePage ? '#home' : '/' },
-    { name: 'About Us', href: isHomePage ? '#about' : '/#about' },
-    { name: 'Amenities', href: '/amenities' },
+    { name: 'About', href: isHomePage ? '#about' : '/#about' },
+    { name: 'Programs', href: '/programs' },
     { name: 'Gallery', href: isHomePage ? '#gallery' : '/#gallery' },
-    { name: 'Things To Do', href: '/things-to-do' },
+    { name: 'Workouts', href: '/workouts' },
     { name: 'Contact', href: isHomePage ? '#contact' : '/#contact' },
   ];
 
@@ -51,10 +51,10 @@ const Navbar = () => {
           data-testid="navbar-logo"
         >
           <div className="w-10 h-10 bg-[#E62429] flex items-center justify-center transform -skew-x-6">
-            <span className="font-heading font-black text-white text-xl transform skew-x-6">E</span>
+            <span className="font-heading font-black text-white text-xl transform skew-x-6">I</span>
           </div>
           <span className="font-heading font-bold text-xl tracking-tight text-white">
-            EDEN<span className="text-[#E62429]">RESORT</span>
+            IRON<span className="text-[#E62429]">FORGE</span>
           </span>
         </Link>
 
@@ -89,12 +89,12 @@ const Navbar = () => {
           ))}
         </div>
 
-        {/* Book Now Button */}
+        {/* Join Now Button */}
         <div className="hidden lg:block">
           <a
             href={isHomePage ? '#contact' : '/#contact'}
             className="btn-skewed bg-[#E62429] hover:bg-[#C41E23] text-white px-6 py-3 font-semibold tracking-widest uppercase text-sm transition-all duration-300 glow-red-hover inline-block"
-            data-testid="book-now-btn"
+            data-testid="join-now-btn"
             onClick={(e) => {
               if (isHomePage) {
                 e.preventDefault();
@@ -102,7 +102,7 @@ const Navbar = () => {
               }
             }}
           >
-            <span>Book Now</span>
+            <span>Join Now</span>
           </a>
         </div>
 
@@ -167,9 +167,9 @@ const Navbar = () => {
                     document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
                   }
                 }}
-                data-testid="mobile-book-now-btn"
+                data-testid="mobile-join-now-btn"
               >
-                <span>Book Now</span>
+                <span>Join Now</span>
               </a>
             </div>
           </motion.div>

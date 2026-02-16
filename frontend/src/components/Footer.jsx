@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Instagram, Facebook, Twitter } from 'lucide-react';
+import { MapPin, Phone, Mail, Instagram, Facebook, Youtube } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -12,14 +12,14 @@ const Footer = () => {
           <div>
             <Link to="/" className="flex items-center gap-3 mb-6">
               <div className="w-10 h-10 bg-[#E62429] flex items-center justify-center transform -skew-x-6">
-                <span className="font-heading font-black text-white text-xl transform skew-x-6">E</span>
+                <span className="font-heading font-black text-white text-xl transform skew-x-6">I</span>
               </div>
               <span className="font-heading font-bold text-xl tracking-tight text-white">
-                EDEN<span className="text-[#E62429]">RESORT</span>
+                IRON<span className="text-[#E62429]">FORGE</span>
               </span>
             </Link>
             <p className="text-[#A1A1AA] text-sm leading-relaxed">
-              Experience luxury redefined. Where cinematic elegance meets world-class hospitality in an unforgettable escape.
+              Transform your body, elevate your mind. Professional fitness coaching and personalized workout programs to help you achieve your goals.
             </p>
           </div>
 
@@ -29,7 +29,7 @@ const Footer = () => {
               Quick Links
             </h4>
             <ul className="space-y-3">
-              {['Home', 'About Us', 'Amenities', 'Gallery', 'Contact'].map((item) => (
+              {['Home', 'About', 'Programs', 'Gallery', 'Contact'].map((item) => (
                 <li key={item}>
                   <a
                     href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
@@ -51,20 +51,20 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="text-[#E62429] mt-1 flex-shrink-0" />
                 <span className="text-[#A1A1AA] text-sm">
-                  123 Paradise Bay Road,<br />
-                  Malibu, California 90265
+                  456 Fitness Boulevard,<br />
+                  Los Angeles, CA 90028
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="text-[#E62429] flex-shrink-0" />
-                <a href="tel:+18005551234" className="text-[#A1A1AA] hover:text-white text-sm transition-colors">
-                  +1 (800) 555-1234
+                <a href="tel:+13105551234" className="text-[#A1A1AA] hover:text-white text-sm transition-colors">
+                  +1 (310) 555-1234
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-[#E62429] flex-shrink-0" />
-                <a href="mailto:hello@edenresort.com" className="text-[#A1A1AA] hover:text-white text-sm transition-colors">
-                  hello@edenresort.com
+                <a href="mailto:coach@ironforge.fit" className="text-[#A1A1AA] hover:text-white text-sm transition-colors">
+                  coach@ironforge.fit
                 </a>
               </li>
             </ul>
@@ -79,7 +79,7 @@ const Footer = () => {
               {[
                 { icon: Instagram, href: '#', label: 'Instagram' },
                 { icon: Facebook, href: '#', label: 'Facebook' },
-                { icon: Twitter, href: '#', label: 'Twitter' },
+                { icon: Youtube, href: '#', label: 'Youtube' },
               ].map(({ icon: Icon, href, label }) => (
                 <a
                   key={label}
@@ -93,7 +93,7 @@ const Footer = () => {
               ))}
             </div>
             <p className="text-[#52525B] text-xs">
-              Subscribe for exclusive offers
+              Get free workout tips
             </p>
             <div className="flex mt-3">
               <input
@@ -115,7 +115,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-[#52525B] text-sm">
-            &copy; {currentYear} Eden Resort. All rights reserved.
+            &copy; {currentYear} IronForge Fitness. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-[#52525B] hover:text-white text-sm transition-colors">
