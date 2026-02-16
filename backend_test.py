@@ -89,10 +89,10 @@ class GymAPITester:
         
         # Test POST contact form
         test_contact = {
-            "name": "John Doe",
-            "email": "john@example.com", 
+            "name": "Marcus Johnson",
+            "email": "marcus@example.com", 
             "phone": "+1234567890",
-            "message": "I'm interested in booking a stay at your resort."
+            "message": "I'm interested in personal training sessions at IronForge Fitness."
         }
         post_success, response = self.run_test(
             "Submit Contact Form",
